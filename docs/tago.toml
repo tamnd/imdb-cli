@@ -1,0 +1,10 @@
+title       = "imdb"
+baseURL     = "https://imdb-cli.tamnd.com/"
+description = "Browse IMDB movies, TV shows, and people"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/imdb-cli"
