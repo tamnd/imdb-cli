@@ -16,6 +16,9 @@ import (
 	"time"
 )
 
+// Host is the canonical hostname this package targets.
+const Host = "www.imdb.com"
+
 // DefaultUserAgent identifies the client to IMDB.
 const DefaultUserAgent = "imdb/dev (+https://github.com/tamnd/imdb-cli)"
 
